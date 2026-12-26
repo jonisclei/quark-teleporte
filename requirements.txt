@@ -1,0 +1,6 @@
+opencv-python
+numpy
+googlesearch-python
+datetime
+
+pip install -r requirements.txt
