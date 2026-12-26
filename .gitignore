@@ -1,0 +1,4 @@
+*.key
+*.qglo
+__pycache__/
+.env
